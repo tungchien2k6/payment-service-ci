@@ -8,6 +8,6 @@ class PaymentTest {
     void testCalculateFee() {
         int amount = 100000;
         int fee = (int) (amount * 0.02);
-        assertEquals(2000, fee);
+        assertEquals(9999, fee);
     }
 }
